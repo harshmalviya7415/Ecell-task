@@ -1,0 +1,3 @@
+PORT=Yourportnumber
+MONGO_URI=Yourmongouri
+SECRET_KEY=Yoursecretkey
